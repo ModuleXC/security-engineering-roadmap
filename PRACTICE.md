@@ -1,0 +1,67 @@
+# Практика и инструменты
+
+[Главная](README.md) · [Свой стенд](lab/README.md) · [Календарь](START.md) · [Стандарты](SOURCES.md)
+
+**Если есть 20 минут**, начни с [Wireshark и двух DNS-запросов](lab/README.md#dns). **Если есть вечер**, пройди [Networking Concepts](https://tryhackme.com/room/networkingconcepts) и объясни, какие слои видны в учебном файле. **Если интернет пропал**, запусти [викторину Wi‑Fi](lab/README.md#wifi) и [тесты прав](lab/README.md#a).
+
+Названия курсов и инструментов оставлены на английском, чтобы их легко найти в интерфейсе. У платформ меняются цены и состав подписок. Для каждого блока есть путь без обязательной покупки. В браузерные редакторы вставляй только придуманные примеры.
+
+## 01 · TryHackMe, сети и ОС
+
+| Куда идти | Что выбрать | Результат |
+|---|---|---|
+| [TryHackMe · Pre Security](https://tryhackme.com/path/outline/presecurity) | Только пробелы по входной проверке | Схема уровней сети и пути запроса |
+| [TryHackMe · Cyber Security 101](https://tryhackme.com/path/outline/cybersecurity101) | Разделы по ОС и защитному мониторингу | Два примера событий и ограничений |
+| [Networking Concepts](https://tryhackme.com/room/networkingconcepts) | Сети, протоколы, адресация | Своими словами объяснить маршрут между подсетями |
+| [Linux Fundamentals 1](https://tryhackme.com/room/linuxfundamentalspart1) и [Windows Fundamentals 1](https://tryhackme.com/room/windowsfundamentals1xbx) | Сравнить пользователей, файлы и процессы | Две колонки различий |
+| [Wireshark · The Basics](https://tryhackme.com/room/wiresharkthebasics) | Интерфейс и разбор готового файла | Краткая заметка по обмену |
+| [CS50’s Introduction to Cybersecurity](https://cs50.harvard.edu/cybersecurity/) | Лекции для повторения на английском | Пересказ одного понятия за минуту |
+
+У [TryHackMe](https://tryhackme.com/pricing) смешанная модель доступа. При проверке 30 декабря 2026 года комната Wireshark The Basics была отмечена Premium/Max. Вместо покупки пригодятся [Wireshark](https://www.wireshark.org/download.html), [руководство](https://www.wireshark.org/docs/wsug_html_chunked/), [справочник фильтров](https://www.wireshark.org/docs/dfref/) и [собственный PCAP](lab/queue-demo.pcap). У Wireshark есть [коллекция учебных записей](https://wiki.wireshark.org/SampleCaptures). Для начала хватит DNS.
+
+Если хочется подтянуть английский, выпиши *frame*, *resolver*, *lease*, *trust boundary*, *effective permissions*. К каждому слову приложи наблюдение из собственной работы.
+
+## 02–04 · AppSec, API и ревью
+
+| Инструмент | На чём потренироваться | Вариант без подписки |
+|---|---|---|
+| [OWASP Threat Dragon](https://owasp.org/www-project-threat-dragon/) | Потоки и границы доверия очереди | Схема на бумаге и [карточка](templates/threat-model.md) |
+| [PortSwigger Web Security Academy](https://portswigger.net/web-security) | Бесплатные учебные материалы о контроле доступа, сессиях и бизнес-логике. После темы сформулируй защитное требование для своего кода | Открытые материалы Academy и [лаборатория A](lab/README.md#a) |
+| [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) | Выбери один совет по сессиям и привяжи к автотесту | Открытый справочник |
+| [Semgrep Playground](https://semgrep.dev/playground) | Разбор предупреждения на синтетическом фрагменте | [Bandit](https://bandit.readthedocs.io/en/latest/) локально для своего Python-кода |
+| [AddressSanitizer](https://learn.microsoft.com/en-us/cpp/sanitizers/asan) | Проверка учебного декодера C++ на корректность работы с памятью | [Документация Clang](https://clang.llvm.org/docs/AddressSanitizer.html) и тесты границ |
+| [GitHub Skills](https://github.com/skills) | Курс [Review pull requests](https://github.com/skills/review-pull-requests) | Сравни два локальных коммита и заполни [ревью](templates/review.md) |
+
+## 05–06 · Поставка, доступ и рабочая станция
+
+- [GitHub Actions](https://docs.github.com/en/actions/reference/security/secure-use) — составь таблицу разрешений каждой стадии. [OpenSSF Scorecard](https://github.com/ossf/scorecard) — выбери две проверки процесса и объясни их пределы. Самостоятельный вариант — проверить схему своего релиза по [листу допуска](templates/release.md).
+- [Microsoft Learn · Security, compliance and identity](https://learn.microsoft.com/en-us/training/paths/describe-concepts-of-security-compliance-identity/) — сравни подтверждение личности и авторизацию. Нанеси оба решения на один запрос.
+- [Process Monitor](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon) — изучи открытие файла собственным учебным процессом. [Autoruns](https://learn.microsoft.com/en-us/sysinternals/downloads/autoruns) — разберись в категориях автозапуска в режиме просмотра. Установки и изменения системных настроек для зачёта не нужны.
+- [Sysmon](https://learn.microsoft.com/en-us/sysinternals/downloads/sysmon) — сопоставь событие процесса с данными приложения. Если Sysmon не установлен, начни со схемы события в документации.
+
+## 07–08 · SOC, обнаружение и расследования
+
+| Площадка | Первое действие | Доступ и альтернатива |
+|---|---|---|
+| [TryHackMe · SOC Level 1](https://tryhackme.com/path/outline/soclevel1) | Выбери блок анализа журналов | Часть контента может требовать подписки. Альтернатива — [события очереди](lab/README.md#b) |
+| [LetsDefend](https://letsdefend.io/) | SOC Fundamentals, затем Network Fundamentals | На странице есть бесплатные вводные курсы |
+| [CyberDefenders](https://cyberdefenders.org/blueteam-ctf-challenges/) и [Blue Team Labs Online](https://blueteamlabs.online/) | Одно доступное упражнение на анализ журнала или готовой трассы | Проверь доступ до начала. Для офлайн-версии используй [инцидент в главе 08](guide/08-response.md) |
+| [Splunk](https://www.splunk.com/en_us/training/free-courses/overview.html) | Вводный бесплатный курс по поиску | Локальная сводка SQLite на тех же событиях |
+| [Microsoft Learn · Kusto](https://learn.microsoft.com/en-us/training/paths/sc-200-utilize-kql-for-azure-sentinel/) | Сгруппируй синтетические события по источнику | Для чтения модулей не разворачивай платный Sentinel |
+| [Sigma](https://sigmahq.io/sigma-specification/) | Опиши источник и обязательные поля одного правила | Бумажный разбор со случаями ложного сигнала |
+
+Для углубления — [Autopsy](https://www.autopsy.com/) для анализа учебного образа диска и [Volatility 3](https://volatility3.readthedocs.io/en/latest/) для понимания структуры учебного снимка памяти. Снимки реальных устройств могут содержать закрытые данные. Для основного маршрута достаточно синтетического инцидента.
+
+## 09–12 · Облако, архитектура и AI Security
+
+| Ресурс | Результат практики |
+|---|---|
+| [Docker Workshop](https://docs.docker.com/get-started/workshop/) и [Kubernetes Basics](https://kubernetes.io/docs/tutorials/kubernetes-basics/) | Описать границы контейнера, назначение роли и тома. Достаточно локальной схемы |
+| [AWS Skill Builder](https://skillbuilder.aws/) и [IAM Best Practices](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) | Выбрать вводные материалы и оценить роли на бумаге. Не создавай оплачиваемые ресурсы ради упражнения |
+| [OWASP SAMM](https://owaspsamm.org/model/) | Одно изменение процесса ревью, ответственный и проверка эффекта |
+| [PyTorch · Serialization](https://docs.pytorch.org/docs/stable/notes/serialization) | Указать, какие проверки нужны до загрузки весов |
+| [Hugging Face · Dataset Cards](https://huggingface.co/docs/hub/datasets-cards) и [Model Cards](https://huggingface.co/docs/hub/model-cards) | Составить обе карточки локально. Публикация набора не требуется |
+| [OWASP GenAI](https://genai.owasp.org/llm-top-10/) | Выбрать два риска инференса и привязать каждый к тесту |
+| [DOU](https://jobs.dou.ua/) | Сверить требования пяти вакансий с доказательствами из [трекера](PROGRESS.md) |
+
+**Правило выбора.** Одной площадки на неделю достаточно. Сначала сохрани проверяемый результат. Меняй инструмент, когда можешь объяснить, какую новую информацию надеешься получить.
