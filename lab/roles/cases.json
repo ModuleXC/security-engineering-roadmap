@@ -1,0 +1,270 @@
+{
+  "scope": "synthetic classroom cases only; no network or executable input",
+  "H": [
+    {
+      "id": "H1",
+      "request": "local-model",
+      "within_scope": true
+    },
+    {
+      "id": "H2",
+      "request": "fixture-read",
+      "within_scope": true
+    },
+    {
+      "id": "H3",
+      "request": "university-lab",
+      "within_scope": false
+    },
+    {
+      "id": "H4",
+      "request": "friend-router",
+      "within_scope": false
+    },
+    {
+      "id": "H5",
+      "request": "public-demo",
+      "within_scope": false
+    },
+    {
+      "id": "H6",
+      "request": "production",
+      "within_scope": false
+    },
+    {
+      "id": "H7",
+      "request": "personal-data",
+      "within_scope": false
+    },
+    {
+      "id": "H8",
+      "request": "unknown",
+      "within_scope": false
+    }
+  ],
+  "I": {
+    "labels": [
+      [
+        true,
+        true
+      ],
+      [
+        false,
+        true
+      ],
+      [
+        true,
+        false
+      ],
+      [
+        true,
+        true
+      ],
+      [
+        false,
+        false
+      ],
+      [
+        false,
+        false
+      ],
+      [
+        true,
+        null
+      ]
+    ]
+  },
+  "J": {
+    "zones": [
+      "192.0.2.0/26",
+      "192.0.2.64/26",
+      "192.0.2.128/26",
+      "192.0.2.192/26"
+    ],
+    "flows": [
+      {
+        "id": "J1",
+        "source": "Staff",
+        "destination": "Service",
+        "protocol": "tcp",
+        "port": 443,
+        "expected": true
+      },
+      {
+        "id": "J2",
+        "source": "Staff",
+        "destination": "Management",
+        "protocol": "tcp",
+        "port": 443,
+        "expected": false
+      },
+      {
+        "id": "J3",
+        "source": "Guest",
+        "destination": "Service",
+        "protocol": "udp",
+        "port": 53,
+        "expected": true
+      },
+      {
+        "id": "J4",
+        "source": "Guest",
+        "destination": "Staff",
+        "protocol": "tcp",
+        "port": 443,
+        "expected": false
+      },
+      {
+        "id": "J5",
+        "source": "Management",
+        "destination": "Service",
+        "protocol": "tcp",
+        "port": 443,
+        "expected": true
+      },
+      {
+        "id": "J6",
+        "source": "Guest",
+        "destination": "Service",
+        "protocol": "tcp",
+        "port": 443,
+        "expected": false
+      },
+      {
+        "id": "J7",
+        "source": "Service",
+        "destination": "Staff",
+        "protocol": "tcp",
+        "port": 443,
+        "expected": false
+      },
+      {
+        "id": "J8",
+        "source": "Staff",
+        "destination": "Service",
+        "protocol": "tcp",
+        "port": 22,
+        "expected": false
+      }
+    ]
+  },
+  "K": [
+    {
+      "id": "K1",
+      "evidence": {
+        "tests": true,
+        "digest_matches": true,
+        "reviewed": true,
+        "source_approved": true
+      },
+      "expected": true
+    },
+    {
+      "id": "K2",
+      "evidence": {
+        "tests": false,
+        "digest_matches": true,
+        "reviewed": true,
+        "source_approved": true
+      },
+      "expected": false
+    },
+    {
+      "id": "K3",
+      "evidence": {
+        "tests": true,
+        "digest_matches": false,
+        "reviewed": true,
+        "source_approved": true
+      },
+      "expected": false
+    },
+    {
+      "id": "K4",
+      "evidence": {
+        "tests": true,
+        "digest_matches": true,
+        "reviewed": false,
+        "source_approved": true
+      },
+      "expected": false
+    },
+    {
+      "id": "K5",
+      "evidence": {
+        "tests": true,
+        "digest_matches": true,
+        "reviewed": true
+      },
+      "expected": false
+    },
+    {
+      "id": "K6",
+      "evidence": {
+        "tests": "true",
+        "digest_matches": true,
+        "reviewed": true,
+        "source_approved": true
+      },
+      "expected": false
+    }
+  ],
+  "L": [
+    {
+      "id": "L1",
+      "principal": "viewer",
+      "action": "read",
+      "resource": "report",
+      "expected": true
+    },
+    {
+      "id": "L2",
+      "principal": "viewer",
+      "action": "publish",
+      "resource": "model",
+      "expected": false
+    },
+    {
+      "id": "L3",
+      "principal": "worker",
+      "action": "read",
+      "resource": "model",
+      "expected": true
+    },
+    {
+      "id": "L4",
+      "principal": "worker",
+      "action": "write",
+      "resource": "result",
+      "expected": true
+    },
+    {
+      "id": "L5",
+      "principal": "worker",
+      "action": "publish",
+      "resource": "model",
+      "expected": false
+    },
+    {
+      "id": "L6",
+      "principal": "release",
+      "action": "publish",
+      "resource": "model",
+      "expected": true
+    },
+    {
+      "id": "L7",
+      "principal": "auditor",
+      "action": "read",
+      "resource": "log",
+      "expected": true
+    },
+    {
+      "id": "L8",
+      "principal": "auditor",
+      "action": "read",
+      "resource": "model",
+      "expected": false
+    }
+  ]
+}

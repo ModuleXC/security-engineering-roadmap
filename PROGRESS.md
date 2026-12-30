@@ -191,3 +191,79 @@
 **Сдача** — хронология, меры, тест восстановления и English summary. Ссылка — …
 
 **Резерв углубления:** две недели на повторение и исправление пробелов, вне 24-недельного счётчика.
+
+
+<a id="role-progress"></a>
+
+## Дополнительные профессиональные ветки (44 недели на выбор)
+
+[Обзор](guide/specializations/roles/README.md) · [Кейсы и тесты H–L](lab/roles/README.md). Не смешивать с 48+24: выбирай отдельную ветку, галочка только после третьего уровня освоения. Все пункты открыты, результаты фиксируй ссылкой/датой.
+
+### [N](guide/specializations/roles/network.md)
+
+- [ ] N01 · Ethernet, ARP и адресация
+- [ ] N02 · Routing, TCP/UDP
+- [ ] N03 · DHCP, DNS, NAT, TLS
+- [ ] N04 · VLAN и сегментация
+- [ ] N05 · Firewall и ACL
+- [ ] N06 · VPN, Zero Trust, Wi-Fi
+- [ ] N07 · IDS/IPS, flow и PCAP
+- [ ] N08 · Network hardening
+- [ ] N09 · Диагностика доступности
+- [ ] N10 · Secure enterprise design
+
+**Сдача:** итоговый пакет ветки, воспроизводимые доказательства и English summary. Ссылка — …
+
+### [RTO](guide/specializations/roles/red-team.md)
+
+- [ ] RTO01 · ROE и границы
+- [ ] RTO02 · Attack surface
+- [ ] RTO03 · API control validation
+- [ ] RTO04 · Identity и trust
+- [ ] RTO05 · Network control validation
+- [ ] RTO06 · Threat-informed assessment 🟧
+- [ ] RTO07 · Purple Team
+- [ ] RTO08 · Reporting и retest
+
+**Сдача:** итоговый пакет ветки, воспроизводимые доказательства и English summary. Ссылка — …
+
+### [MA](guide/specializations/roles/malware.md)
+
+- [ ] MA01 · Intake и evidence
+- [ ] MA02 · PE/ELF sections
+- [ ] MA03 · Control/data flow
+- [ ] MA04 · Capabilities 🟧
+- [ ] MA05 · Dynamic observation собственной программы
+- [ ] MA06 · Кластеры и evidence
+- [ ] MA07 · Detection engineering
+- [ ] MA08 · Incident handoff
+
+**Сдача:** итоговый пакет ветки, воспроизводимые доказательства и English summary. Ссылка — …
+
+### [DS](guide/specializations/roles/devsecops.md)
+
+- [ ] DS01 · SDLC и trust chain
+- [ ] DS02 · CI identity
+- [ ] DS03 · SAST и code review
+- [ ] DS04 · SCA и SBOM
+- [ ] DS05 · Secrets management
+- [ ] DS06 · Integrity и SLSA
+- [ ] DS07 · IaC / container review
+- [ ] DS08 · Release gates
+- [ ] DS09 · Operations и rollback
+- [ ] DS10 · Pipeline capstone
+
+**Сдача:** итоговый пакет ветки, воспроизводимые доказательства и English summary. Ссылка — …
+
+### [CL](guide/specializations/roles/cloud.md)
+
+- [ ] CL01 · Shared responsibility
+- [ ] CL02 · IAM и federation
+- [ ] CL03 · VPC/VNet
+- [ ] CL04 · Storage и KMS
+- [ ] CL05 · Kubernetes security
+- [ ] CL06 · IaC и drift
+- [ ] CL07 · Logging и IR
+- [ ] CL08 · Secure architecture / ML
+
+**Сдача:** итоговый пакет ветки, воспроизводимые доказательства и English summary. Ссылка — …

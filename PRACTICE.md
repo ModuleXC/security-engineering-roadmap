@@ -96,3 +96,25 @@
 | [Blue Team Labs Online](https://blueteamlabs.online/) | Расследования и артефакты | Средняя–высокая | [Free и Pro](https://support.blueteamlabs.online/hc/en-gb/articles/27488518976412-Getting-Started-with-BTLO) | Браузер/локальные инструменты по задаче | Анализ безопасного логового кейса, краткий отчёт |
 
 Дополнительно: [Intel SDM](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html), [Microsoft x64 ABI](https://learn.microsoft.com/en-us/cpp/build/x64-calling-convention), [ELF ABI](https://refspecs.linuxfoundation.org/elf/index.html), [NIST CFReDS](https://cfreds.nist.gov/), [NIST SP 800-86](https://csrc.nist.gov/pubs/sp/800/86/final), [CUDA Best Practices Guide](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html). Сначала выбирай конкретное упражнение, затем ресурс. Из публичных полигонов и CFReDS не скачивай неизвестные образцы: проверяй описание материала и условия, используй только заведомо безопасные логовые/сетевые/учебные задания. Если такой выбор недоступен, пройди [офлайн-практику](lab/advanced/README.md). Никакой подписки для выполнения тестов репозитория не требуется.
+
+
+<a id="role-tools"></a>
+
+## Инструменты расширенных веток
+
+Всё основное доступно самостоятельно и бесплатно; не требуется настоящая инфраструктура. Указана сложность для студента после базовых глав. У платных сервисов условия меняются, в программе они не обязательны.
+
+| Инструмент / ресурс | Назначение | Уровень | Стоимость / среда | Опыт |
+|---|---|---|---|---|
+| [Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer) | Симуляция топологий | Начальная–средняя | Бесплатное обучение; Windows/Linux/macOS по версии, может требоваться аккаунт | N01–N10 / J |
+| [Wireshark](https://www.wireshark.org/docs/wsug_html_chunked/) | Офлайн пакетный разбор | Средняя | Бесплатно; Windows/Linux/macOS | N07, J |
+| [capa](https://github.com/mandiant/capa) | Классификация возможностей по признакам файла | Средняя–высокая | Open source, Windows/Linux/macOS по сборке | MA04, **свой benign-бинарник**, сверка вывода |
+| [NIST testing guide](https://csrc.nist.gov/pubs/sp/800/115/final) / [ATT&CK](https://attack.mitre.org/) | ROE и контекст наблюдений | Средняя | Бесплатные документы, браузер | H, RTO01/06 |
+| [SPDX](https://spdx.dev/) / [SLSA](https://slsa.dev/spec/v1.2/) | SBOM и происхождение артефактов | Средняя–высокая | Открытые спецификации, браузер | DS04/06, K |
+| [Trivy](https://aquasecurity.github.io/trivy/) | Проверка конфигураций и зависимостей | Средняя | Open source; CLI по поддерживаемой сборке, WSL2 подходит для benign-проекта | DS07, ручное подтверждение findings |
+| [Sigstore](https://docs.sigstore.dev/) | Подпись и проверка provenance | Средняя–высокая | Open source; CLI по версии, документация в браузере | DS06: теория и локальный manifest, без внешней публикации |
+| [GitHub Actions secure use](https://docs.github.com/en/actions/reference/security/secure-use) | Безопасность CI | Средняя | Документация бесплатна; hosted runtime зависит от тарифов, локальные тесты бесплатны | DS02/08/10 |
+| [AWS IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) / [Azure](https://learn.microsoft.com/en-us/azure/security/fundamentals/) | Identity и ответственность | Средняя–высокая | Документация бесплатна, браузер; ресурсы могут стоить денег, не создавать | CL01–04, L |
+| [Kubernetes Security](https://kubernetes.io/docs/concepts/security/) / [Terraform](https://developer.hashicorp.com/terraform/language) | Review деклараций | Средняя–высокая | Бесплатная документация, браузер; локальное чтение YAML/HCL | CL05/06, DS07; не выполнять apply |
+
+[Кейсы H–L](lab/roles/README.md) — пять рабочих заданий с эталонными ожиданиями и офлайн-тестами. [Границы практики](guide/constitution-ua.md#wifi) обязательны.

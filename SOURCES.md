@@ -69,3 +69,17 @@
 | [Wireshark](https://www.wireshark.org/learn.html) · [официальный DNS reference](https://www.wireshark.org/docs/dfref/d/dns.html) | Пассивный офлайн-анализ искусственного PCAP |
 
 Условия платформ: [TryHackMe Free/Premium/Max](https://tryhackme.com/pricing), [CyberDefenders Free/Pro/Business](https://help.cyberdefenders.org/en/articles/19105904-free-pro-or-business-which-cyberrange-plan-should-i-choose), [BTLO Getting Started](https://support.blueteamlabs.online/hc/en-gb/articles/27488518976412-Getting-Started-with-BTLO). Платные опции не обязательны. Использовать только безопасные учебные материалы без неизвестных исполняемых файлов. [Актуальные границы практики и ссылки на законодательство Украины](guide/constitution-ua.md#wifi) сохраняются.
+
+
+## Дополнительные профессиональные ветки (30 декабря 2026)
+
+| Источник | Использование |
+|---|---|
+| [NIST SP 800-115](https://csrc.nist.gov/pubs/sp/800/115/final) | ROE, планирование и отчётность; исторический стандарт методологии, не руководство по эксплуатации |
+| [OWASP WSTG](https://owasp.org/projects/web-security-testing-guide) · [MITRE ATT&CK](https://attack.mitre.org/) | Категории контроля и защитная интерпретация наблюдений |
+| [Cisco Packet Tracer](https://www.netacad.com/courses/getting-started-cisco-packet-tracer) · [Wireshark User Guide](https://www.wireshark.org/docs/wsug_html_chunked/) · [NIST SP 800-207](https://csrc.nist.gov/pubs/sp/800/207/final) | Симуляция, анализ своего учебного PCAP, Zero Trust |
+| [PE format](https://learn.microsoft.com/en-us/windows/win32/debug/pe-format) · [capa](https://github.com/mandiant/capa) · [Process Monitor](https://learn.microsoft.com/en-us/sysinternals/downloads/procmon) | Разбор исключительно своих benign-программ |
+| [NIST SSDF v1.1](https://csrc.nist.gov/pubs/sp/800/218/final) · [GitHub Actions secure use](https://docs.github.com/en/actions/reference/security/secure-use) · [SLSA v1.2](https://slsa.dev/spec/v1.2/) · [SPDX](https://spdx.dev/) · [Sigstore](https://docs.sigstore.dev/) · [Trivy](https://aquasecurity.github.io/trivy/) | Безопасный SDLC, CI, происхождение, состав, review |
+| [AWS IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) · [AWS VPC](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html) · [Azure security](https://learn.microsoft.com/en-us/azure/security/fundamentals/) · [Kubernetes](https://kubernetes.io/docs/concepts/security/) · [Terraform](https://developer.hashicorp.com/terraform/language) | Концепции облака, IAM, сети и review конфигураций |
+
+Учебные модели не гарантируют семантику конкретного продукта; проверяй документацию нужной версии. [УК Украины](https://data.rada.gov.ua/ogd/zak/perv/text/d82054.htm) и [правовые границы курса](guide/constitution-ua.md#wifi) сохраняются.
