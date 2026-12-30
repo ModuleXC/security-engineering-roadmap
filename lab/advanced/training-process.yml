@@ -1,0 +1,17 @@
+title: Training Process Marker Only
+id: 253e62a7-a77f-4986-9f11-f55bc2f6a9cc
+status: test
+description: Matches a fictional benign classroom process event only
+author: Security Engineering Roadmap
+date: 2026-12-30
+logsource:
+  product: windows
+  category: process_creation
+detection:
+  selection:
+    Image|endswith: '\TrainingViewer.exe'
+    CommandLine|contains: '--training-review'
+  condition: selection
+falsepositives:
+  - Benign classroom activity by design
+level: informational

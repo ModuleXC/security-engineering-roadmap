@@ -49,3 +49,23 @@
 ## Происхождение маршрута
 
 За основу структуры взят [Security Engineer Roadmap 2026](https://github.com/AqibTayyab/Security-Engineer-Roadmap-2026) Muhammad Aqib Tayyab. Сверенный исходный README имел Git blob `685d795ed975a0875ee35b059ecc8ae658bb353f`. [Исходная лицензия MIT](LICENSE.upstream) сохранена с указанием автора. Новые расписание, учебные сценарии, код, упражнения и критерии сдачи относятся к этой переработке. Ссылки на документацию принадлежат соответствующим проектам.
+
+## Системное углубление · первоисточники
+
+Проверка официальных страниц 30 декабря 2026 года; фиксируй версию документации и инструментов при выполнении опыта. Не копируй чужие учебные материалы в репозиторий; сохраняй ссылки и собственные результаты.
+
+| Документация | Как применять |
+|---|---|
+| [Intel® 64 and IA-32 SDM](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html) | Том 1 — модель исполнения; том 2 — отдельные инструкции; том 3 — память и защита |
+| [Microsoft x64 calling convention](https://learn.microsoft.com/en-us/cpp/build/x64-calling-convention) · [x86-64 psABI](https://gitlab.com/x86-psABIs/x86-64-ABI) | Сравнить ABI на одинаковой собственной функции |
+| [PE/COFF](https://learn.microsoft.com/en-us/windows/win32/debug/pe-format) · [ELF specifications](https://refspecs.linuxfoundation.org/elf/index.html) | Структура файла, машинная архитектура, заголовки, пределы учебного читателя |
+| [LLVM](https://llvm.org/docs/GettingStarted.html) · [llvm-objdump](https://llvm.org/docs/CommandGuide/llvm-objdump.html) · [GDB](https://sourceware.org/gdb/) · [WinDbg](https://learn.microsoft.com/en-us/windows-hardware/drivers/debugger/) · [Ghidra](https://github.com/NationalSecurityAgency/ghidra) | Отладить, разобрать и сверить исключительно своё приложение |
+| [Linux proc](https://docs.kernel.org/filesystems/proc.html) · [Windows virtual address space](https://learn.microsoft.com/en-us/windows/win32/memory/virtual-address-space) · [Sysinternals](https://learn.microsoft.com/en-us/sysinternals/) | Границы наблюдения процессов, виртуальная память и артефакты |
+| [CUDA Best Practices](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html) | Раздельно измерить корректность, transfer, kernel и end-to-end; не переносить CPU-выводы на GPU |
+| [YARA](https://yara.readthedocs.io/en/stable/) · [Sigma](https://sigmahq.io/sigma-specification/) · [ATT&CK version history](https://attack.mitre.org/resources/versions/) | Защитные правила, источник и точная версия, оценка ошибок |
+| [NIST SP 800-86](https://csrc.nist.gov/pubs/sp/800/86/final) (2006) · [NIST SP 800-61 Rev.3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) | Методика обращения с доказательствами и современный IR; не юридическая консультация |
+| [CFReDS](https://cfreds.nist.gov/) · [Autopsy](https://www.autopsy.com/download/) · [Sleuth Kit](https://www.sleuthkit.org/) | Только специально проверенные безопасные образы; свой FAT12 по лаборатории G |
+| [Volatility 3](https://volatility3.readthedocs.io/en/stable/) · [symbol tables](https://volatility3.readthedocs.io/en/stable/symbol-tables.html) · [macOS support note](https://volatility3.readthedocs.io/en/stable/getting-started-mac-tutorial.html) | Совместимость снимка и символов; macOS анализ не активно поддерживается |
+| [Wireshark](https://www.wireshark.org/learn.html) · [официальный DNS reference](https://www.wireshark.org/docs/dfref/d/dns.html) | Пассивный офлайн-анализ искусственного PCAP |
+
+Условия платформ: [TryHackMe Free/Premium/Max](https://tryhackme.com/pricing), [CyberDefenders Free/Pro/Business](https://help.cyberdefenders.org/en/articles/19105904-free-pro-or-business-which-cyberrange-plan-should-i-choose), [BTLO Getting Started](https://support.blueteamlabs.online/hc/en-gb/articles/27488518976412-Getting-Started-with-BTLO). Платные опции не обязательны. Использовать только безопасные учебные материалы без неизвестных исполняемых файлов. [Актуальные границы практики и ссылки на законодательство Украины](guide/constitution-ua.md#wifi) сохраняются.

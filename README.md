@@ -1,5 +1,7 @@
 # Security Engineering · от приложения до ML-системы
 
+**[Reverse Engineering · Malware Analysis · DFIR](guide/specializations/README.md)** · [Углублённый прогресс](PROGRESS.md#advanced-progress)
+
 **[Начать сегодня](START.md)　·　[Практика и инструменты](PRACTICE.md)　·　[Трекер на 48 недель](PROGRESS.md)　·　[Лаборатория](lab/README.md)**
 
 [Конституция и интернет](guide/constitution-ua.md)　·　[Стенды R1–R8](lab/stands.md)　·　[Blue Team и журналы](guide/blue-team.md)　·　[Специализации](TRACKS.md#roles)
@@ -88,3 +90,11 @@ python -B lab/wifi_quiz.py
 ---
 
 [Редакции стандартов и первоисточники](SOURCES.md) · Сверено 30 декабря 2026 года. Основа — [Security Engineer Roadmap 2026](https://github.com/AqibTayyab/Security-Engineer-Roadmap-2026) Muhammad Aqib Tayyab. [Исходная лицензия](LICENSE.upstream).
+
+## Системное углубление: Reverse Engineering, Malware Analysis и DFIR
+
+**[Открыть 24-недельный системный трек](guide/specializations/README.md)** · [Инструменты и цены](PRACTICE.md#advanced-tools) · [Лаборатории E–G](lab/advanced/README.md) · [Отдельный трекер](PROGRESS.md#advanced-progress).
+
+Это продолжение, не замена первого года. В неделях 3–4, 14–17, 23–24, 25–32 и 43–44 добавлены короткие фундаментальные опыты в пределах существующего времени. Углубление связывает собственные PE/ELF, архитектуру x86-64 и оптимизацию C++ с анализом синтетических отчётов, YARA/Sigma и сохранностью доказательств. Никакие прежние задания или отметки не удалены. Необязательно проходить все треки одновременно: выбери глубину по интересам к системной безопасности и ML Runtime.
+
+> **🟧** Только безопасные материалы и авторизованная практика по [существующим границам](guide/constitution-ua.md#wifi); никаких вредоносных образцов, обходов и эксплуатации. Учебные модели не заменяют проверку настоящих инструментов.

@@ -59,3 +59,7 @@
 ---
 
 [← Идентичность, Windows и Linux](06-identity.md)　·　[Расследование и реагирование →](08-response.md)
+
+## Фундамент Malware Analysis · недели 25–28
+
+В 25 отличи признаки и доказательства компрометации; в 26 сопоставь два синтетических маркера в [лаборатории F](../lab/advanced/README.md#f); в 27 на отдельной выборке посчитай precision/recall; в 28 прочитай вымышленный отчёт и реши, есть ли достаточная наблюдаемость для mapping ATT&CK. [Триаж](specializations/03-malware-triage.md) · [YARA/Sigma](specializations/04-malware-detection.md). 🟧 Без создания/запуска malware.
