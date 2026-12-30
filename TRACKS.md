@@ -2,6 +2,23 @@
 
 [Главная](README.md) · [Площадки](PRACTICE.md) · [Кейс](templates/case.md)
 
+<a id="roles"></a>
+
+## Как называется работа, которая тебе интересна
+
+| Что хочется делать | Что искать в вакансиях | Учебная проба |
+|---|---|---|
+| Посмотреть на защиту с позиции атакующего в согласованных границах и объяснить владельцу риск | [Penetration Tester](https://www.cyber.gc.ca/en/education-community/academic-outreach-cyber-skills-development/canadian-cyber-security-skills-framework/penetration-tester?wbdisable=true), для сетей — Network Penetration Tester, для веба — Web Application Penetration Tester | Описать [границы теста](guide/constitution-ua.md#wifi) и оформить проверяемый отчёт по вымышленной сети. Диагностика сети — вводная практика |
+| Создавать защиту продукта, проверять архитектуру и исправлять код вместе с командой | [Application Security Engineer](https://devguide.owasp.org/en/02-foundations/02-secure-development/), Product Security Engineer | Проверить [отзыв доступа к жалобе](lab/stands.md#r2) и добавить свой тест |
+| Разбирать тревоги и выстраивать хронологию | [SOC Analyst](https://www.cyber.gc.ca/en/education-community/academic-outreach-cyber-skills-development/canadian-cyber-security-skills-framework/cyber-security-operations-analyst), [Incident Responder](https://www.cyber.gc.ca/en/education-community/academic-outreach-cyber-skills-development/canadian-cyber-security-skills-framework/cyber-incident-responder) | Разобрать [пропажу журналов](guide/blue-team.md) и записать пределы вывода |
+| Писать проверки, которые ловят подозрительные события, и измерять ложные тревоги | Detection Engineer | Сравнить [две версии правила](guide/07-detection.md) на одной размеченной выборке |
+
+**Offensive Security** — широкое направление, в которое входит пентест. В [упражнении Red Team / Blue Team](https://csrc.nist.gov/glossary/term/red_team_blue_team_approach) одна сторона имитирует согласованную угрозу, вторая обнаруживает её и реагирует. При совместном разборе Purple Team обе стороны сверяют ожидаемые и фактические сигналы. Названия должностей у работодателей различаются.
+
+Для разработчика, которому нравятся сети и программирование, удобная проба на выходные — [сравнить два состояния Wi‑Fi](lab/stands.md#r8), потом [восстановить цепочку выдачи файла](guide/blue-team.md#demo). Оцени, что сильнее увлекло — сеть, код проверки доступа или расследование.
+
+## План на полгода
+
 После 48 учебных недель выбери **один** основной трек. Каждая строка ниже рассчитана на четыре учебные недели. Оставь ещё две недели резерва на полугодие. Если базовый кейс пока невозможно воспроизвести, сначала доведи его до работающей демонстрации.
 
 | Месяц | AppSec / Product Security | Cloud / Detection Engineering | AI / ML Security |
