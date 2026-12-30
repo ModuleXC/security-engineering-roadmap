@@ -32,6 +32,8 @@ python -B -m unittest discover -s lab -v
 
 ## I · Malware Analyst: дело TrainingViewer
 
+**[Практикум I · один бинарник, четыре запуска](evidence.md#viewer)**. Сначала зафиксируй собственные наблюдения на безопасном C++ примере. Затем разбери вымышленные карточки ниже. У них другой источник данных.
+
 [MA01–08](../../guide/specializations/roles/malware.md)
 
 1. Создай два безопасных текста в local/, один содержит TRAINING_CASE_42 и REVIEW_FIXTURE, второй только TRAINING_CASE_42. Метаданные и хеш через Python; скопируй первый, измени букву в копии. Не скачивай исполняемые файлы неизвестного происхождения.
@@ -90,18 +92,29 @@ A/B одинаковые по условию, C не то же содержим�
 
 ## L · Cloud: IAM и конфигурация ML-сервиса
 
+**[Практикум L · проверка хранилища](evidence.md#s3)**. После общей матрицы проверь три отдельных снимка S3. В первом задании действует условная модель прав, во втором сравниваются конкретные поля конфигурации.
+
 [CL01–08](../../guide/specializations/roles/cloud.md)
 
 Декларативная учебная модель, не семантика AWS/Azure. Four principals: viewer, worker, release, auditor. Actions и resources точны; неизвестные запрещены; запрет имеет приоритет. Viewer read report; worker read model and write result; release publish model; auditor read log. Запрет worker publish model сохраняется, даже если ошибочный allow добавлен. В реальных облаках политика, inheritance, conditions, boundaries и evaluation имеют собственную семантику.
 
 1. Восемь L-requests разметь по policy. Не создавай облачный проект. Придумай девятый штатный запрос и требование на ограничение. Сравни с официальными IAM рекомендациями.
 2. Архитектура: публичный ingress (HTTPS), private workers, storage model (private), results (private), separate log sink и management plane. Матрица J служит основой, но замени DNS/Service на необходимые направления; не открывай всё ради работы.
-3. Desired: storage private, encryption yes, logs yes, restore_verified yes, worker_permissions scoped. Observed в L: public, encryption yes, logs missing, restore unverified, worker broad. Зафиксируй четыре отличия; missing — отсутствие подтверждения, не доказанное отключение. Для каждого владелец, severity, confidence и corrective test.
+3. Сопоставь пять строк ниже. Для каждого отличия укажи владельца, приоритет, уверенность и способ повторной проверки. Отдели подтверждённое отклонение от недостающего доказательства.
+
+| Контроль | Требование | Наблюдение |
+|---|---|---|
+| Хранилище | Закрытое | В учебном отчёте помечено как публичное |
+| Шифрование | Включено | Включено |
+| Журналирование | Включено | Нет доступных записей для сверки |
+| Восстановление | Успешная проверка | Отчёт о восстановлении отсутствует |
+| Права worker | Только требуемые операции | Выданы дополнительные разрешения |
+
 4. Контейнерное описание: namespace ml, service account worker, runAsNonRoot false, privileged true, широкое право на все ресурсы API, отсутствует network policy. Проведи ревью защиты, предложи минимальные права, private connectivity, image provenance и отсутствие лишних secrets. Только документ, без kubectl/apply.
 5. Лог L: t0 release publishes model; t1 worker reads model; t2 storage policy changed; t3 collector missing. Укажи, что событие изменения не доказывает фактическое чтение посторонним. Запланируй сохранение метаданных и authorized containment/restore. Подготовь архитектурное решение с тремя tradeoffs.
 
 <details><summary>Сверка L</summary>
 
-Разрешены L1/L3/L4/L6/L7, отклонены L2/L5/L8. Drift в public setting, logs, restore, permissions; encryption совпадает. Missing logs и restore unverified требуют доказательств. Закрытая сеть не заменяет разрешения на storage.
+Разрешены L1/L3/L4/L6/L7, отклонены L2/L5/L8. В отчёте два отклонения по доступу и полномочиям. Для журналирования и восстановления данных недостаточно. Шифрование соответствует требованию. Закрытая сеть не заменяет разрешения на storage.
 
 </details>

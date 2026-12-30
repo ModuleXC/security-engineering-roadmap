@@ -83,3 +83,8 @@
 | [AWS IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) · [AWS VPC](https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html) · [Azure security](https://learn.microsoft.com/en-us/azure/security/fundamentals/) · [Kubernetes](https://kubernetes.io/docs/concepts/security/) · [Terraform](https://developer.hashicorp.com/terraform/language) | Концепции облака, IAM, сети и review конфигураций |
 
 Учебные модели не гарантируют семантику конкретного продукта; проверяй документацию нужной версии. [УК Украины](https://data.rada.gov.ua/ogd/zak/perv/text/d82054.htm) и [правовые границы курса](guide/constitution-ua.md#wifi) сохраняются.
+
+## Доказательства для практикумов I и L
+
+- [Сборка MSVC](https://learn.microsoft.com/en-us/cpp/build/building-on-the-command-line) и [Python subprocess](https://docs.python.org/3/library/subprocess.html) — повторяемые запуски собственной программы, код завершения и вывод. Для сопоставления с внешним расследованием используй текст [CERT-UA № 4213](https://cert.gov.ua/article/37829) без вложений.
+- [CloudFormation · PublicAccessBlockConfiguration](https://docs.aws.amazon.com/AWSCloudFormation/latest/TemplateReference/aws-properties-s3-bucket-publicaccessblockconfiguration.html), [get-public-access-block](https://docs.aws.amazon.com/cli/latest/reference/s3api/get-public-access-block.html) и [get-bucket-policy-status](https://docs.aws.amazon.com/cli/latest/reference/s3api/get-bucket-policy-status.html) — названия полей локальных примеров. [Ограничения проверки по одному бакету](https://docs.aws.amazon.com/AmazonS3/latest/userguide/access-control-block-public-access.html) нужны для интерпретации.

@@ -118,3 +118,8 @@
 | [Kubernetes Security](https://kubernetes.io/docs/concepts/security/) / [Terraform](https://developer.hashicorp.com/terraform/language) | Review деклараций | Средняя–высокая | Бесплатная документация, браузер; локальное чтение YAML/HCL | CL05/06, DS07; не выполнять apply |
 
 [Кейсы H–L](lab/roles/README.md) — пять рабочих заданий с эталонными ожиданиями и офлайн-тестами. [Границы практики](guide/constitution-ua.md#wifi) обязательны.
+
+## Два задания для самопроверки
+
+- [MA05 · TrainingViewer](lab/roles/evidence.md#viewer). Python 3.11+ и компилятор C++17. В Windows используй [командную строку разработчика MSVC](https://learn.microsoft.com/en-us/cpp/build/building-on-the-command-line), в Linux или WSL2 — GCC либо Clang. Подойдут уже установленные инструменты.
+- [CL06 · проверка конфигурации S3](lab/roles/evidence.md#s3). Локальное упражнение требует только Python. При желании сравни видимые поля в предоставленной лаборатории [AWS Educate](https://aws.amazon.com/education/awseducate/) в браузере. Для бесплатной учебной площадки нужна регистрация. Ключи личного аккаунта AWS не используются.

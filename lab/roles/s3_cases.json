@@ -1,0 +1,62 @@
+{
+  "template": {
+    "Resources": {
+      "ModelStore": {
+        "Type": "AWS::S3::Bucket",
+        "Properties": {
+          "PublicAccessBlockConfiguration": {
+            "BlockPublicAcls": true,
+            "IgnorePublicAcls": true,
+            "BlockPublicPolicy": true,
+            "RestrictPublicBuckets": true
+          }
+        }
+      }
+    }
+  },
+  "snapshots": {
+    "before": {
+      "logicalId": "ModelStore",
+      "blockResponse": {
+        "PublicAccessBlockConfiguration": {
+          "BlockPublicAcls": true,
+          "IgnorePublicAcls": true,
+          "BlockPublicPolicy": false,
+          "RestrictPublicBuckets": true
+        }
+      },
+      "policyResponse": {
+        "PolicyStatus": {
+          "IsPublic": false
+        }
+      }
+    },
+    "partial": {
+      "logicalId": "ModelStore",
+      "blockResponse": {
+        "PublicAccessBlockConfiguration": {
+          "BlockPublicAcls": true,
+          "IgnorePublicAcls": true,
+          "BlockPublicPolicy": true,
+          "RestrictPublicBuckets": true
+        }
+      }
+    },
+    "after": {
+      "logicalId": "ModelStore",
+      "blockResponse": {
+        "PublicAccessBlockConfiguration": {
+          "BlockPublicAcls": true,
+          "IgnorePublicAcls": true,
+          "BlockPublicPolicy": true,
+          "RestrictPublicBuckets": true
+        }
+      },
+      "policyResponse": {
+        "PolicyStatus": {
+          "IsPublic": false
+        }
+      }
+    }
+  }
+}

@@ -233,10 +233,10 @@
 - [ ] MA02 · PE/ELF sections
 - [ ] MA03 · Control/data flow
 - [ ] MA04 · Capabilities 🟧
-- [ ] MA05 · Dynamic observation собственной программы
+- [ ] MA05 · [Одна программа и четыре запуска](lab/roles/evidence.md#viewer)
 - [ ] MA06 · Кластеры и evidence
 - [ ] MA07 · Detection engineering
-- [ ] MA08 · Incident handoff
+- [ ] MA08 · Отчёт для IR и границы выводов по сообщению CERT-UA
 
 **Сдача:** итоговый пакет ветки, воспроизводимые доказательства и English summary. Ссылка — …
 
@@ -262,8 +262,8 @@
 - [ ] CL03 · VPC/VNet
 - [ ] CL04 · Storage и KMS
 - [ ] CL05 · Kubernetes security
-- [ ] CL06 · IaC и drift
+- [ ] CL06 · [Шаблон, три снимка S3 и повторная проверка](lab/roles/evidence.md#s3)
 - [ ] CL07 · Logging и IR
-- [ ] CL08 · Secure architecture / ML
+- [ ] CL08 · Архитектура ML-сервиса и границы проверки
 
 **Сдача:** итоговый пакет ветки, воспроизводимые доказательства и English summary. Ссылка — …
